@@ -16,7 +16,7 @@ Database.SetInitializer(new AgilaMetoderProjektDbInitializer());
 The accounts admin@admin.com/password and user@user.com/password is always seeded, with corresponding ASP.NET.IDENTITY ROLES. Their profiles will be any one of the randomly created.
 
 ## web.config
-The cultureUi and culture is forced to en-US at the moment (makes it easier to work with coordinates for example).
+The uiCulture and culture is forced to en-US at the moment (makes it easier to work with coordinates for example).
 
 The new connection string should work for more cases.
 
