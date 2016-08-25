@@ -16,7 +16,7 @@ Database.SetInitializer(new AgilaMetoderProjektDbInitializer());
 The accounts admin@admin.com/password and user@user.com/password is always seeded, with corresponding ASP.NET.IDENTITY ROLES. Their profiles will be any one of the randomly created.
 
 # GeoLocation:
-To use the geoLocationV2.js in your view, follow these 2 steps:
+To use the geoScripts.js in your view, follow these 2 steps:
 
 ### First, Add a section scripts, like so:
 
