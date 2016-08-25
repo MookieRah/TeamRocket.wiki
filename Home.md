@@ -14,3 +14,23 @@ Database.SetInitializer(new AgilaMetoderProjektDbInitializer());
 
 ### Seeded User-accounts
 The accounts admin@admin.com/password and user@user.com/password is always seeded, with corresponding ASP.NET.IDENTITY ROLES. Their profiles will be any one of the randomly created.
+
+# GeoLocation:
+
+1. Add a section scripts, like so:
+@section Scripts {
+    <script src="~/Scripts/site/geoScriptsV2.js"></script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlemvE5X2QVIkrj0r4r_rJkLRilNdK9xg&callback=GoogleMapsEventController.initSingleEventDisplayingMap"></script>
+}
+NOTE: you choose which functionality you want to use in the src above, after "callback="
+
+Possible choices:
+ GoogleMapsEventController.initAllEventsDisplayingMap
+ GoogleMapsEventController.initSingleEventDisplayingMap
+ GoogleMapsEventController.initPickerMap
+
+For the "initSingleEventDisplayingMap" a hidden field is required, like so:
+@Html.HiddenFor(n => n.Id)
+
+2. Create a div:
+<div id="map"></div>
