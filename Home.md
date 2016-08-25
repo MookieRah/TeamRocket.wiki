@@ -34,4 +34,4 @@ For the "initSingleEventDisplayingMap" a hidden field is required, like so:
 @Html.HiddenFor(n => n.Id)
 
 2. Create a div:
-<div id="map"></div>
+```<div id="map"></div>```
