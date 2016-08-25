@@ -17,7 +17,7 @@ The accounts admin@admin.com/password and user@user.com/password is always seede
 
 # GeoLocation:
 
-## Add a section scripts, like so:
+### First, Add a section scripts, like so:
 
 ```@section Scripts {<script src="~/Scripts/site/geoScriptsV2.js"></script><script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlemvE5X2QVIkrj0r4r_rJkLRilNdK9xg&callback=GoogleMapsEventController.initSingleEventDisplayingMap"></script>}```
 
@@ -33,5 +33,5 @@ GoogleMapsEventController.initPickerMap
 For the "initSingleEventDisplayingMap" a hidden field is required, like so:
 @Html.HiddenFor(n => n.Id)
 
-## Create a div with id=map to hold the map:
+### Then, Create a div with id=map to hold the map:
 ```<div id="map"></div>```
