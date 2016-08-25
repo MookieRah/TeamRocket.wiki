@@ -35,3 +35,5 @@ For the "initSingleEventDisplayingMap" a hidden field is required, like so:
 
 ### Then, Create a div with id=map to hold the map:
 ```<div id="map"></div>```
+
+### There is no sane implementation to use for the map on the contact page as of now, but that can very easily be hardcoded as we did in the HTML-course.
