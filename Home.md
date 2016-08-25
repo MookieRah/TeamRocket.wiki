@@ -17,7 +17,9 @@ The accounts admin@admin.com/password and user@user.com/password is always seede
 
 ## web.config
 The cultureUi and culture is forced to en-US at the moment (makes it easier to work with coordinates for example).
+
 The new connection string should work for more cases.
+
 ```<add name="Webbsida" connectionString="Data Source=(LocalDb)\MSSQLLocalDB;Initial Catalog=Webbsida;Integrated Security=True" providerName="System.Data.SqlClient" />```
 
 # GeoLocation:
