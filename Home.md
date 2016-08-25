@@ -23,7 +23,7 @@ The new connection string should work for more cases.
 ```<add name="Webbsida" connectionString="Data Source=(LocalDb)\MSSQLLocalDB;Initial Catalog=Webbsida;Integrated Security=True" providerName="System.Data.SqlClient" />```
 
 # GeoLocation:
-To use the geoScripts.js in your view, follow these 2 steps:
+To use the geoScriptsV2.js in your view, follow these 2 steps:
 
 ### First, Add a section scripts, like so:
 
