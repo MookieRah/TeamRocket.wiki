@@ -29,7 +29,7 @@ To use the geoScriptsV2.js in your view, follow these 2 steps:
 
 ```@section Scripts {<script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlemvE5X2QVIkrj0r4r_rJkLRilNdK9xg&callback=GoogleMapsEventController.initSingleEventDisplayingMap"></script>}```
 
-UPDATE: No need to include a script-tag for geoScriptsV2.js any more, as it is bundled and included in every view using section scripts!
+UPDATE: No need to include a script-tag for geoScriptsV2.js any more, as it is bundled and included in every view using section scripts! (yes, copy the code above, this note refers to an earlier version of the wiki)
 
 NOTE: you choose which functionality you want to use in the src above, after "callback="
 
