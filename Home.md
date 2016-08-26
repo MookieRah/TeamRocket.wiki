@@ -27,7 +27,9 @@ To use the geoScriptsV2.js in your view, follow these 2 steps:
 
 ### First, Add a section scripts, like so:
 
-```@section Scripts {<script src="~/Scripts/site/geoScriptsV2.js"></script><script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlemvE5X2QVIkrj0r4r_rJkLRilNdK9xg&callback=GoogleMapsEventController.initSingleEventDisplayingMap"></script>}```
+```@section Scripts {<script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBlemvE5X2QVIkrj0r4r_rJkLRilNdK9xg&callback=GoogleMapsEventController.initSingleEventDisplayingMap"></script>}```
+
+###UPDATE: No need to include a script-tag for geoScriptsV2.js any more, as it is bundled and included in every view using section scripts!
 
 NOTE: you choose which functionality you want to use in the src above, after "callback="
 
